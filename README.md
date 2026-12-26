@@ -1,23 +1,25 @@
 ![Diego Müller · Data Analyst + Cybersecurity](./assets/h4ns7.svg)
 
 <p align="center">
-  <a href="https://github.com/h4ns7?tab=repositories"><strong>Repositories</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/h4ns7/javascript">JavaScript</a> &nbsp; · &nbsp;
-  <a href="https://github.com/h4ns7/html-css">HTML &amp; CSS</a> &nbsp; · &nbsp;
-  <a href="https://github.com/h4ns7/Dev-ops">DevOps</a>
+  <a href="https://www.linkedin.com/in/hansmuller/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/h4ns7?tab=repositories">Repositories</a> &nbsp; · &nbsp;
+  <a href="#tech-stack">Tech stack</a> &nbsp; · &nbsp;
+  <a href="#github-activity">GitHub activity</a>
 </p>
 
 ## Hey, I'm Diego 👋
 
-I work in data analysis and study **Cyber Offensive and Red Team Operations** at Impacta. My favorite part of both fields is figuring out what changed, when it happened, and what the evidence actually supports.
+I'm a **Data Analyst** working with **PostgreSQL**. I use Python to explore questions at the intersection of data and security. One I'm interested in is how to spot unusual login patterns without flagging every change in someone's routine.
 
-Lately, I've been using Python to explore login patterns and test how applications handle permissions.
+I hold degrees in **Information Systems** (SI) and **Systems Analysis and Development** (ADS). I'm currently pursuing postgraduate studies in **Cyber Offensive and Red Team Operations** at **Impacta**.
 
 ## Tech stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,sqlite,js,html,css,git,powershell&amp;theme=dark" alt="Python, FastAPI, SQLite (SQL), JavaScript, HTML5, CSS3, Git and PowerShell" />
-</p>
+| Data & databases | Web & APIs | Tools |
+| :---: | :---: | :---: |
+| ![PostgreSQL, Python and SQLite](https://skillicons.dev/icons?i=postgres,py,sqlite&theme=dark) | ![FastAPI, JavaScript, HTML and CSS](https://skillicons.dev/icons?i=fastapi,js,html,css&theme=dark) | ![Git, GitHub and PowerShell](https://skillicons.dev/icons?i=git,github,powershell&theme=dark) |
+
+Explore my work in [JavaScript](https://github.com/h4ns7/javascript), [HTML & CSS](https://github.com/h4ns7/html-css) and [DevOps](https://github.com/h4ns7/Dev-ops).
 
 ## GitHub activity
 
