@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 250" width="1080" height="250" role="img" aria-label="Diego Müller — Data Analyst · Cybersecurity">
+<defs>
+<linearGradient id="bg"><stop stop-color="#0c1219"/><stop offset="1" stop-color="#102927"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#78cabb" opacity=".28"/></pattern>
+</defs>
+<rect width="1080" height="250" rx="20" fill="url(#bg)"/>
+<rect x="560" y="12" width="500" height="226" fill="url(#grid)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="56" y="60" font-size="18" font-family="monospace" letter-spacing="3" fill="#b4f747">@H4NS7</text>
+<text x="52" y="140" font-size="74" letter-spacing="-3" font-weight="700" fill="#f4f9f7">Diego Müller</text>
+<text x="56" y="192" font-size="27" fill="#c4d8d5">Data Analyst <tspan fill="#b4f747"> / </tspan> Cybersecurity</text>
+</g>
+<g fill="#4ec9af"><rect x="584" y="186" width="10" height="18" rx="3" opacity=".32"/>
+<rect x="602" y="172" width="10" height="32" rx="3" opacity=".32"/>
+<rect x="620" y="159" width="10" height="45" rx="3" opacity=".32"/>
+<rect x="638" y="174" width="10" height="30" rx="3" opacity=".32"/>
+<rect x="656" y="134" width="10" height="70" rx="3" opacity=".32"/>
+<rect x="674" y="151" width="10" height="53" rx="3" opacity=".32"/>
+<rect x="692" y="168" width="10" height="36" rx="3" opacity=".32"/>
+<rect x="710" y="147" width="10" height="57" rx="3" opacity=".32"/>
+<rect x="728" y="115" width="10" height="89" rx="3" opacity=".32"/>
+<rect x="746" y="139" width="10" height="65" rx="3" opacity=".32"/>
+<rect x="764" y="157" width="10" height="47" rx="3" opacity=".32"/>
+<rect x="782" y="123" width="10" height="81" rx="3" opacity=".32"/>
+<rect x="800" y="82" width="10" height="122" rx="3" opacity=".9"/>
+<rect x="818" y="116" width="10" height="88" rx="3" opacity=".32"/>
+<rect x="836" y="139" width="10" height="65" rx="3" opacity=".32"/>
+<rect x="854" y="152" width="10" height="52" rx="3" opacity=".32"/>
+<rect x="872" y="130" width="10" height="74" rx="3" opacity=".32"/>
+<rect x="890" y="150" width="10" height="54" rx="3" opacity=".32"/>
+<rect x="908" y="109" width="10" height="95" rx="3" opacity=".32"/>
+<rect x="926" y="132" width="10" height="72" rx="3" opacity=".32"/>
+<rect x="944" y="161" width="10" height="43" rx="3" opacity=".32"/>
+<rect x="962" y="143" width="10" height="61" rx="3" opacity=".32"/>
+<rect x="980" y="164" width="10" height="40" rx="3" opacity=".32"/>
+<rect x="998" y="176" width="10" height="28" rx="3" opacity=".32"/></g>
+<path d="M574 148 L630 124 678 134 733 99 768 111 805 48 848 121 906 90 952 112 1018 66" fill="none" stroke="#b4f747" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="805" cy="48" r="16" fill="none" stroke="#b4f747" opacity=".5"/><circle cx="805" cy="48" r="7" fill="#b4f747"/>
+</svg>
