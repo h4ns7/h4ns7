@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="324" viewBox="0 0 1200 324">
+<title>Diego Müller | Data Analyst · Cybersecurity</title>
+<defs>
+<linearGradient id="line"><stop stop-color="#0a131c"/><stop offset=".4" stop-color="#48ddb0"/><stop offset=".75" stop-color="#bcff46"/><stop offset="1" stop-color="#2fd7cc"/></linearGradient>
+<radialGradient id="sky" cx="79%" cy="55%" r="57%"><stop stop-color="#174732"/><stop offset=".65" stop-color="#08171c"/><stop offset="1" stop-color="#080e16"/></radialGradient>
+<clipPath id="frame"><rect width="1200" height="324" rx="22"/></clipPath>
+<style>
+@keyframes drift{to{transform:translate(-42px,10px)}}@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:no-preference){.wave{animation:drift 6s ease-in-out infinite alternate}.cursor{animation:blink 1.5s steps(1) infinite}}
+</style></defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="324" fill="url(#sky)"/>
+<g fill="#a5ffc4" opacity=".65"><circle cx="545" cy="15" r="1.6"/><circle cx="682" cy="46" r="0.85"/><circle cx="819" cy="139" r="0.85"/><circle cx="956" cy="90" r="0.85"/><circle cx="1093" cy="103" r="1.6"/><circle cx="582" cy="178" r="0.85"/><circle cx="719" cy="111" r="0.85"/><circle cx="856" cy="106" r="0.85"/><circle cx="993" cy="163" r="1.6"/><circle cx="1130" cy="78" r="0.85"/><circle cx="619" cy="55" r="0.85"/><circle cx="756" cy="94" r="0.85"/><circle cx="893" cy="195" r="1.6"/><circle cx="1030" cy="154" r="0.85"/><circle cx="1167" cy="175" r="0.85"/><circle cx="656" cy="54" r="0.85"/><circle cx="793" cy="199" r="1.6"/><circle cx="930" cy="202" r="0.85"/><circle cx="1067" cy="63" r="0.85"/><circle cx="556" cy="190" r="0.85"/><circle cx="693" cy="175" r="1.6"/><circle cx="830" cy="18" r="0.85"/><circle cx="967" cy="127" r="0.85"/><circle cx="1104" cy="94" r="0.85"/><circle cx="593" cy="123" r="1.6"/><circle cx="730" cy="214" r="0.85"/><circle cx="867" cy="163" r="0.85"/><circle cx="1004" cy="174" r="0.85"/><circle cx="1141" cy="43" r="1.6"/><circle cx="630" cy="178" r="0.85"/><circle cx="767" cy="171" r="0.85"/><circle cx="904" cy="22" r="0.85"/><circle cx="1041" cy="139" r="1.6"/><circle cx="1178" cy="114" r="0.85"/><circle cx="667" cy="151" r="0.85"/><circle cx="804" cy="46" r="0.85"/><circle cx="941" cy="207" r="1.6"/><circle cx="1078" cy="22" r="0.85"/><circle cx="567" cy="103" r="0.85"/><circle cx="704" cy="42" r="0.85"/><circle cx="841" cy="43" r="1.6"/><circle cx="978" cy="106" r="0.85"/><circle cx="1115" cy="27" r="0.85"/><circle cx="604" cy="214" r="0.85"/><circle cx="741" cy="55" r="1.6"/><circle cx="878" cy="162" r="0.85"/><circle cx="1015" cy="127" r="0.85"/><circle cx="1152" cy="154" r="0.85"/><circle cx="641" cy="39" r="1.6"/><circle cx="778" cy="190" r="0.85"/><circle cx="915" cy="199" r="0.85"/><circle cx="1052" cy="66" r="0.85"/><circle cx="1189" cy="199" r="1.6"/><circle cx="678" cy="190" r="0.85"/><circle cx="815" cy="39" r="0.85"/><circle cx="952" cy="154" r="0.85"/><circle cx="1089" cy="127" r="1.6"/><circle cx="578" cy="162" r="0.85"/><circle cx="715" cy="55" r="0.85"/><circle cx="852" cy="214" r="0.85"/><circle cx="989" cy="27" r="1.6"/><circle cx="1126" cy="106" r="0.85"/><circle cx="615" cy="43" r="0.85"/><circle cx="752" cy="42" r="0.85"/><circle cx="889" cy="103" r="1.6"/></g>
+<circle cx="960" cy="145" r="95" stroke="#afff68" stroke-opacity=".26" fill="none"/>
+<circle cx="960" cy="145" r="74" stroke="#afff68" stroke-opacity=".5" fill="none"/>
+<circle cx="960" cy="145" r="53" fill="#bcfa5a"/>
+<g class="wave" stroke="url(#line)" fill="none" stroke-width="1.45"><path opacity="0.39" d="M480 265 C650 180 690 290 810 122 S940 238 1100 56 S1260 210 1380 30"/>
+<path opacity="0.40" d="M480 267 C650 184 690 292 810 125 S940 240 1100 60 S1260 212 1380 30"/>
+<path opacity="0.42" d="M480 269 C650 188 690 294 810 128 S940 242 1100 64 S1260 214 1380 30"/>
+<path opacity="0.43" d="M480 271 C650 192 690 296 810 131 S940 244 1100 68 S1260 216 1380 30"/>
+<path opacity="0.44" d="M480 273 C650 196 690 298 810 134 S940 246 1100 72 S1260 218 1380 30"/>
+<path opacity="0.46" d="M480 275 C650 200 690 300 810 137 S940 248 1100 76 S1260 220 1380 30"/>
+<path opacity="0.47" d="M480 277 C650 204 690 302 810 140 S940 250 1100 80 S1260 222 1380 30"/>
+<path opacity="0.48" d="M480 279 C650 208 690 304 810 143 S940 252 1100 84 S1260 224 1380 30"/>
+<path opacity="0.49" d="M480 281 C650 212 690 306 810 146 S940 254 1100 88 S1260 226 1380 30"/>
+<path opacity="0.51" d="M480 283 C650 216 690 308 810 149 S940 256 1100 92 S1260 228 1380 30"/>
+<path opacity="0.52" d="M480 285 C650 220 690 310 810 152 S940 258 1100 96 S1260 230 1380 30"/>
+<path opacity="0.53" d="M480 287 C650 224 690 312 810 155 S940 260 1100 100 S1260 232 1380 30"/>
+<path opacity="0.55" d="M480 289 C650 228 690 314 810 158 S940 262 1100 104 S1260 234 1380 30"/>
+<path opacity="0.56" d="M480 291 C650 232 690 316 810 161 S940 264 1100 108 S1260 236 1380 30"/>
+<path opacity="0.57" d="M480 293 C650 236 690 318 810 164 S940 266 1100 112 S1260 238 1380 30"/>
+<path opacity="0.58" d="M480 295 C650 240 690 320 810 167 S940 268 1100 116 S1260 240 1380 30"/>
+<path opacity="0.60" d="M480 297 C650 244 690 322 810 170 S940 270 1100 120 S1260 242 1380 30"/>
+<path opacity="0.61" d="M480 299 C650 248 690 324 810 173 S940 272 1100 124 S1260 244 1380 30"/>
+<path opacity="0.62" d="M480 301 C650 252 690 326 810 176 S940 274 1100 128 S1260 246 1380 30"/>
+<path opacity="0.64" d="M480 303 C650 256 690 328 810 179 S940 276 1100 132 S1260 248 1380 30"/>
+<path opacity="0.65" d="M480 305 C650 260 690 330 810 182 S940 278 1100 136 S1260 250 1380 30"/>
+<path opacity="0.66" d="M480 307 C650 264 690 332 810 185 S940 280 1100 140 S1260 252 1380 30"/>
+<path opacity="0.68" d="M480 309 C650 268 690 334 810 188 S940 282 1100 144 S1260 254 1380 30"/>
+<path opacity="0.69" d="M480 311 C650 272 690 336 810 191 S940 284 1100 148 S1260 256 1380 30"/>
+<path opacity="0.70" d="M480 313 C650 276 690 338 810 194 S940 286 1100 152 S1260 258 1380 30"/>
+<path opacity="0.72" d="M480 315 C650 280 690 340 810 197 S940 288 1100 156 S1260 260 1380 30"/>
+<path opacity="0.73" d="M480 317 C650 284 690 342 810 200 S940 290 1100 160 S1260 262 1380 30"/>
+<path opacity="0.74" d="M480 319 C650 288 690 344 810 203 S940 292 1100 164 S1260 264 1380 30"/>
+<path opacity="0.75" d="M480 321 C650 292 690 346 810 206 S940 294 1100 168 S1260 266 1380 30"/>
+<path opacity="0.77" d="M480 323 C650 296 690 348 810 209 S940 296 1100 172 S1260 268 1380 30"/>
+<path opacity="0.78" d="M480 325 C650 300 690 350 810 212 S940 298 1100 176 S1260 270 1380 30"/>
+<path opacity="0.79" d="M480 327 C650 304 690 352 810 215 S940 300 1100 180 S1260 272 1380 30"/>
+<path opacity="0.81" d="M480 329 C650 308 690 354 810 218 S940 302 1100 184 S1260 274 1380 30"/>
+<path opacity="0.82" d="M480 331 C650 312 690 356 810 221 S940 304 1100 188 S1260 276 1380 30"/>
+<path opacity="0.83" d="M480 333 C650 316 690 358 810 224 S940 306 1100 192 S1260 278 1380 30"/>
+<path opacity="0.84" d="M480 335 C650 320 690 360 810 227 S940 308 1100 196 S1260 280 1380 30"/>
+<path opacity="0.86" d="M480 337 C650 324 690 362 810 230 S940 310 1100 200 S1260 282 1380 30"/>
+<path opacity="0.87" d="M480 339 C650 328 690 364 810 233 S940 312 1100 204 S1260 284 1380 30"/>
+<path opacity="0.88" d="M480 341 C650 332 690 366 810 236 S940 314 1100 208 S1260 286 1380 30"/>
+<path opacity="0.90" d="M480 343 C650 336 690 368 810 239 S940 316 1100 212 S1260 288 1380 30"/>
+<path opacity="0.91" d="M480 345 C650 340 690 370 810 242 S940 318 1100 216 S1260 290 1380 30"/>
+<path opacity="0.92" d="M480 347 C650 344 690 372 810 245 S940 320 1100 220 S1260 292 1380 30"/>
+<path opacity="0.94" d="M480 349 C650 348 690 374 810 248 S940 322 1100 224 S1260 294 1380 30"/>
+<path opacity="0.95" d="M480 351 C650 352 690 376 810 251 S940 324 1100 228 S1260 296 1380 30"/>
+</g>
+<g font-family="Consolas,monospace" fill="#b9fb53" font-size="22"><text x="64" y="78">&gt;_ h4ns7</text><rect class="cursor" x="193" y="60" width="11" height="22"/></g>
+<text x="58" y="184" font-family="Arial,Helvetica,sans-serif" font-weight="700" fill="#f5faf9" font-size="94" letter-spacing="-4">Diego Müller</text>
+<text x="65" y="249" font-size="24" font-family="Consolas,monospace" fill="#cae1df">Data Analyst <tspan fill="#b9fb53">+</tspan> Cybersecurity</text>
+</g></svg>
