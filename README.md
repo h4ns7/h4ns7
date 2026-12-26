@@ -1,27 +1,22 @@
-![Diego Müller — Data Analyst and Cybersecurity student](./assets/diego-muller.svg)
+![Diego Müller · Data Analyst + Cybersecurity](./assets/h4ns7.svg)
 
-I'm a data analyst studying **Cyber Offensive and Red Team Operations** at Impacta. I use Python and SQL to explore security questions, especially how to tell routine account activity from an access attempt worth investigating.
+<p align="center">
+  <a href="https://github.com/h4ns7?tab=repositories"><strong>Repositories</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/h4ns7/javascript">JavaScript</a> &nbsp; · &nbsp;
+  <a href="https://github.com/h4ns7/html-css">HTML &amp; CSS</a> &nbsp; · &nbsp;
+  <a href="https://github.com/h4ns7/Dev-ops">DevOps</a>
+</p>
 
-## What I'm building
+## Hey, I'm Diego 👋
 
-### SentinelIAM · Identity and access management
+I work in data analysis and study **Cyber Offensive and Red Team Operations** at Impacta. My favorite part of both fields is figuring out what changed, when it happened, and what the evidence actually supports.
 
-A local Python lab where I build access controls and study the events they produce.
+Lately, I've been using Python to explore login patterns and test how applications handle permissions.
 
-**One question behind the project:** What happens to an open session when an administrator suspends an account?
+`Python`　`SQL`　`JavaScript`　`Git`　`PowerShell`
 
-I used two independent test clients to simulate separate browser sessions. Suspending the account revoked its sessions, and reactivating it still required a fresh login. I added an automated test to check that behavior after code changes.
+## GitHub activity
 
-| Area | What I worked on |
-| --- | --- |
-| Identity | Role-based permissions, session revocation and two-factor authentication |
-| Analytics | Comparing login times against each account’s previous 14 days of activity |
-| Investigation | Grouping related events and showing why each one adds to a review score |
-
-**Built with** Python · FastAPI · SQLAlchemy · SQLite · Pytest
-
-## What I'm exploring next
-
-How often does an unusual login time flag a legitimate change in someone's routine? I'm interested in measuring false positives and making alerts more useful to the person reviewing them.
-
-[Explore my repositories →](https://github.com/h4ns7?tab=repositories)
+<p align="center">
+  <img width="94%" alt="Diego Müller’s GitHub contributions over the last 30 weeks" src="https://ssr-contributions-svg.vercel.app/_/h4ns7?chart=3dbar&amp;gap=0.6&amp;scale=2&amp;flatten=2&amp;animation=wave&amp;animation_duration=1&amp;animation_delay=0.05&amp;animation_amplitude=20&amp;animation_frequency=0.5&amp;animation_wave_center=10_0&amp;format=svg&amp;weeks=30&amp;theme=green" />
+</p>
